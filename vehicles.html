@@ -1,70 +1,53 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sw">
 <head>
-<meta charset="UTF-8">
-<title>Our Vehicles | Kingstone Motors</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<style>
-body { font-family: Arial, sans-serif; margin:0; background:#f8fafc; }
-header { background:#0f172a; color:white; padding:30px; text-align:center; }
-.container { max-width:1100px; margin:auto; padding:30px; }
-.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
-.card { background:white; border-radius:6px; box-shadow:0 0 10px rgba(0,0,0,0.05); overflow:hidden; }
-.card img { width:100%; height:180px; object-fit:cover; }
-.card .info { padding:15px; }
-.card h3 { margin:5px 0; }
-.price { color:#16a34a; font-weight:bold; }
-.btn { display:inline-block; margin-top:10px; background:#22c55e; color:white; padding:8px 12px; text-decoration:none; border-radius:4px; }
-footer { text-align:center; padding:15px; background:#e5e7eb; }
-</style>
+  <meta charset="UTF-8">
+  <title>Vehicles | Kingstone Motors</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
 
-<header>
-<h1>Available Vehicles</h1>
-<p>Quality Cars Imported from Japan</p>
+<header class="header">
+  <h1>All Vehicles</h1>
+  <a class="btn" href="https://wa.me/255629162658">WhatsApp Us</a>
 </header>
 
-<div class="container">
-<div class="grid">
+<section class="section">
+  <h2>Filter Cars</h2>
+  <div class="filters">
+    <button class="filter-btn" data-type="All">All</button>
+    <button class="filter-btn" data-type="SUV">SUV</button>
+    <button class="filter-btn" data-type="Sedan">Sedan</button>
+    <button class="filter-btn" data-type="Hatchback">Hatchback</button>
+    <button class="filter-btn" data-type="Truck">Truck</button>
+  </div>
+</section>
 
-<div class="card">
-<img src="https://images.unsplash.com/photo-1549924231-f129b911e442" alt="Toyota IST">
-<div class="info">
-<h3>Toyota IST</h3>
-<p>Year: 2008 | Auto | Petrol</p>
-<p class="price">TZS 13,500,000</p>
-<a href="car-toyota-ist.html" class="btn">View Details</a>
-</div>
-</div>
+<section class="grid">
 
-<div class="card">
-<img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738" alt="Toyota Vitz">
-<div class="info">
-<h3>Toyota Vitz</h3>
-<p>Year: 2010 | Auto | Petrol</p>
-<p class="price">TZS 11,800,000</p>
-<a href="#" class="btn">Enquire</a>
-</div>
-</div>
+  <div class="card" data-type="SUV">
+    <img src="https://via.placeholder.com/300x200">
+    <h3>Toyota Harrier</h3>
+  </div>
 
-<div class="card">
-<img src="https://images.unsplash.com/photo-1617531653520-4893f1d3ed47" alt="Toyota Noah">
-<div class="info">
-<h3>Toyota Noah</h3>
-<p>Year: 2012 | Auto | Petrol</p>
-<p class="price">TZS 18,500,000</p>
-<a href="#" class="btn">Enquire</a>
-</div>
-</div>
+  <div class="card" data-type="SUV">
+    <img src="https://via.placeholder.com/300x200">
+    <h3>Toyota RAV4</h3>
+  </div>
 
-</div>
-</div>
+  <div class="card" data-type="Hatchback">
+    <img src="https://via.placeholder.com/300x200">
+    <h3>Toyota Vitz</h3>
+  </div>
 
-<footer>
-<p>© 2026 Kingstone Motors | Arusha, Tanzania</p>
-</footer>
+  <div class="card" data-type="Truck">
+    <img src="https://via.placeholder.com/300x200">
+    <h3>Toyota Hilux</h3>
+  </div>
 
+</section>
+
+<script src="js/main.js"></script>
 </body>
 </html>
